@@ -1,0 +1,45 @@
+{
+  "n_train": 673738,
+  "n_test": 173108,
+  "n_eval": 170161,
+  "cutoff": "2016-10-19 18:24:00",
+  "use_lags": true,
+  "model": {
+    "MAE": 14.962938452405794,
+    "RMSE": 38.63736120011286,
+    "RMSLE": 0.3208859560426828,
+    "MAPE_%": 16.00775375907507,
+    "R2": 0.9809620528240547
+  },
+  "baseline_profile": {
+    "MAE": 25.594578617230116,
+    "RMSE": 62.36003134998556,
+    "RMSLE": 0.39264581793440473,
+    "MAPE_%": 28.454740574071373,
+    "R2": 0.9504072888251555
+  },
+  "baseline_naive_168h": {
+    "MAE": 15.944792558885311,
+    "RMSE": 41.561913711320926,
+    "RMSLE": 0.39418448442745024,
+    "MAPE_%": 22.803327199492447,
+    "R2": 0.9779709243503092
+  },
+  "mae_improvement_vs_best_baseline_%": 6.157835562008451,
+  "per_building": {
+    "model": {
+      "median_NMAE_%": 12.36930655301098,
+      "median_CVRMSE_%": 18.312274879150234
+    },
+    "baseline_profile": {
+      "median_NMAE_%": 16.425506591796875,
+      "median_CVRMSE_%": 22.46985626220703
+    },
+    "baseline_naive_168h": {
+      "median_NMAE_%": 12.953168869018555,
+      "median_CVRMSE_%": 20.323413848876953
+    },
+    "share_buildings_model_beats_best_baseline_%": 76.0,
+    "n_buildings": 100
+  }
+}
